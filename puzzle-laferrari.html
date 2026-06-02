@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Puzzle</title>
+<link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+
+<div class="navigacija">
+<a href="index.html" id="Logo"><img id="Logo" src="Slike/POCETNA/logo.png"></a>
+
+</div>
+<div id="game">
+<div id="game-wrapper">
+<div id="top-pieces" class="pieces-row">
+    <img src="Slike/LAFERRARI/Puzzle/LaFerrari_01.jpg" class="piece" draggable="true" data-position="1">
+    <img src="Slike/LAFERRARI/Puzzle/LaFerrari_02.jpg" class="piece" draggable="true" data-position="2">
+    <img src="Slike/LAFERRARI/Puzzle/LaFerrari_03.jpg" class="piece" draggable="true" data-position="3">
+    <img src="Slike/LAFERRARI/Puzzle/LaFerrari_04.jpg" class="piece" draggable="true" data-position="4">
+</div>
+
+<div style="display: flex; gap: 10px;">
+<div id="left-pieces" class="pieces-column">
+    <img src="Slike/LAFERRARI/Puzzle/LaFerrari_05.jpg" class="piece" draggable="true" data-position="5">
+    <img src="Slike/LAFERRARI/Puzzle/LaFerrari_06.jpg" class="piece" draggable="true" data-position="6">
+    <img src="Slike/LAFERRARI/Puzzle/LaFerrari_07.jpg" class="piece" draggable="true" data-position="7">
+    <img src="Slike/LAFERRARI/Puzzle/LaFerrari_08.jpg" class="piece" draggable="true" data-position="8">
+</div>
+ <div id="board">   
+<div class="slot" data-position="1"></div>
+<div class="slot" data-position="2"></div>
+<div class="slot" data-position="3"></div>
+<div class="slot" data-position="4"></div>
+<div class="slot" data-position="5"></div>
+<div class="slot" data-position="6"></div>
+<div class="slot" data-position="7"></div>
+<div class="slot" data-position="8"></div>
+<div class="slot" data-position="9"></div>
+<div class="slot" data-position="10"></div>
+<div class="slot" data-position="11"></div>
+<div class="slot" data-position="12"></div>
+<div class="slot" data-position="13"></div>
+<div class="slot" data-position="14"></div>
+<div class="slot" data-position="15"></div>
+<div class="slot" data-position="16"></div>
+</div>
+
+<div id="right-pieces" class="pieces-column">
+    <img src="Slike/LAFERRARI/Puzzle/LaFerrari_09.jpg" class="piece" draggable="true" data-position="9">
+    <img src="Slike/LAFERRARI/Puzzle/LaFerrari_10.jpg" class="piece" draggable="true" data-position="10">
+    <img src="Slike/LAFERRARI/Puzzle/LaFerrari_11.jpg" class="piece" draggable="true" data-position="11">
+    <img src="Slike/LAFERRARI/Puzzle/LaFerrari_12.jpg" class="piece" draggable="true" data-position="12">
+</div>
+</div>
+<div id="bottom-pieces" class="pieces-row">
+    <img src="Slike/LAFERRARI/Puzzle/LaFerrari_13.jpg" class="piece" draggable="true" data-position="13">
+    <img src="Slike/LAFERRARI/Puzzle/LaFerrari_14.jpg" class="piece" draggable="true" data-position="14">
+    <img src="Slike/LAFERRARI/Puzzle/LaFerrari_15.jpg" class="piece" draggable="true" data-position="15">
+    <img src="Slike/LAFERRARI/Puzzle/LaFerrari_16.jpg" class="piece" draggable="true" data-position="16">
+</div>
+</div>
+
+<div id="reference">
+<p><strong>Konačna slika</strong></p>
+<img style="width: 800px; height: 500px;" src="Slike/LAFERRARI/Puzzle/Slika.jpg" alt="Rešenje">
+</div>
+</div>
+<br><br>
+<div id="game">
+<button onclick="shufflePieces()">Promešaj delove</button>
+<button onclick="resetGame()">Ponovo pokreni igru</button>
+</div>
+</div>
+<br><br><br>
+<footer class="footer">
+
+    <div class="footer-top">
+
+        <div class="footer-column">
+            <h3>SPORTSKA KOLA</h3>
+            <ul>
+                <li><a href="SF90-Promocija.html">SF90 Stradale</a></li>
+                <li><a href="LaFerrari-Promocija.html">LaFerrari</a></li>
+                <li><a href="Roma-Promocija.html">Roma</a></li>
+                <li><a href="849-Promocija.html">849 Testarossa</a></li>
+                <li><a href="488Pista-Promocija.html">488 Pista</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <hr class="footer-line">
+
+    <div class="footer-social">
+        <a href="#">Facebook</a>
+        <a href="#">Instagram</a>
+        <a href="#">TikTok</a>
+        <a href="#">X</a>
+        <a href="#">YouTube</a>
+    </div>
+
+    <hr class="footer-line">
+
+</footer> 
+
+<script>
+let draggedPiece = null;
+const piecesContainers = [
+document.getElementById('top-pieces'),
+document.getElementById('bottom-pieces'),
+document.getElementById('left-pieces'),
+document.getElementById('right-pieces')
+];
+
+
+document.querySelectorAll('.piece').forEach(piece => {
+piece.addEventListener('dragstart', e => {
+draggedPiece = piece;
+});
+});
+
+
+document.querySelectorAll('.slot').forEach(slot => {
+slot.addEventListener('dragover', e => e.preventDefault());
+
+
+slot.addEventListener('drop', e => {
+e.preventDefault();
+if (!draggedPiece) return;
+
+
+if (slot.children.length === 0 && draggedPiece.dataset.position === slot.dataset.position) {
+slot.appendChild(draggedPiece);
+checkWin();
+} else {
+alert('Ovo nije pravo mesto za ovu sliku!');
+}
+});
+});
+
+
+function checkWin() {
+const slots = document.querySelectorAll('.slot');
+let correct = true;
+
+
+slots.forEach(slot => {
+if (slot.children.length === 0) correct = false;
+else if (slot.children[0].dataset.position !== slot.dataset.position) correct = false;
+});
+
+
+if (correct) {
+setTimeout(() => alert('Bravo! Puzzle je složen 🎉'), 100);
+}
+}
+
+
+function shufflePieces() {
+const allPieces = [];
+piecesContainers.forEach(container => allPieces.push(...Array.from(container.children)));
+allPieces.sort(() => Math.random() - 0.5);
+
+
+
+piecesContainers.forEach((container, index) => {
+for (let i = 0; i < 4; i++) {
+container.appendChild(allPieces[index * 4 + i]);
+}
+});
+}
+
+
+function resetGame() {
+
+const boardSlots = document.querySelectorAll('.slot');
+boardSlots.forEach(slot => {
+if (slot.children.length > 0) {
+const piece = slot.children[0];
+const position = parseInt(piece.dataset.position);
+if (position <= 4) piecesContainers[0].appendChild(piece);
+else if (position <= 8) piecesContainers[2].appendChild(piece);
+else if (position <= 12) piecesContainers[3].appendChild(piece);
+else piecesContainers[1].appendChild(piece);
+}
+});
+
+
+shufflePieces();
+}
+
+
+
+shufflePieces();
+</script>
+
+</body>
+</html>

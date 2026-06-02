@@ -1,0 +1,550 @@
+#Logo{
+    background-image: url("../Slike/POCETNA/providno.png"); 
+    width: 25px;
+    height: 25px;
+    display: flex;
+}
+#auto{ 
+    object-fit: cover; 
+    cursor: pointer; 
+    object-position: center center;
+    transition: opacity 1s ease-in-out; 
+    opacity: 1; 
+} 
+body{
+    background-color: black;
+}
+.Promocija{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.pocetni{
+    display: block;
+    align-items: center;
+    padding: 100px;
+    padding-top: 100px;
+    padding-bottom: 100px;
+    background-color: #d7e0e0;   
+    color: #000;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+  position: relative;
+  padding-top: 100px;
+  padding-bottom: 100px;
+}
+
+
+.mySlides {
+  display: none;
+}
+
+
+.cursor {
+  cursor: pointer;
+}
+
+
+.prev {
+  cursor: pointer;
+  position: absolute;
+  top: 50%;
+  width: auto;
+  padding: 50px;
+  margin-top: -50px;
+  color: white;
+  font-weight: bold;
+  font-size: 20px;
+  border-radius: 0 3px 3px 0;
+  user-select: none;
+  -webkit-user-select: none;
+  margin-left: -150px;
+}
+
+.next {
+  cursor: pointer;
+  position: absolute;
+  top: 50%;
+  width: auto;
+  padding: 50px;
+  margin-top: -50px;
+  color: white;
+  font-weight: bold;
+  font-size: 20px;
+  border-radius: 0 3px 3px 0;
+  user-select: none;
+  -webkit-user-select: none;
+  margin-right: -150px;
+}
+
+
+.next {
+  right: 0;
+  border-radius: 3px 0 0 3px;
+}
+
+
+.prev:hover,
+.next:hover {
+  background-color: rgba(0, 0, 0, 0.8);
+}
+.tekst1 {
+    min-height: 60vh;      
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transform: translateY(400px);
+}
+.tekst1 span{
+    font-size: 4rem;       
+    text-align: center;
+    margin: -200;
+    padding: 0;
+    color: white;
+}
+.tekst1 h1{
+    font-size: 4rem;       
+    text-align: center;
+    margin: -200;
+    padding: 0;
+    color: white;
+}
+.auto-tekst {
+     position: absolute;
+    top: 50%;            
+    left: 50%;           
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 3rem;
+    opacity: 0;
+}
+#trVideo {
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
+    display: block;
+}
+.auto-blok {
+    position: relative;
+    display: inline-block;
+    width: 960px;
+    height: 494px;
+    overflow: hidden;
+}
+
+.hero-video {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.hero-video video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero-title {
+    pointer-events: none;
+    position: absolute;
+    bottom: 10%;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 10vw;
+    color: white;
+    font-weight: 900;
+    text-shadow: 0 0 50px rgba(0,0,0,0.6);
+    z-index: 10;
+}
+.hero-image {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+.section-title {
+    position: absolute;
+    bottom: 10%;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 12vw;
+    color: white;
+    font-weight: 900;
+    text-shadow: 0 0 25px rgba(0,0,0,0.7);
+    z-index: 10;
+}
+.specs-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 60px;
+    background-color: #d7e0e0;   
+    color: #000;
+    font-family: Arial, sans-serif;
+}
+
+
+.specs-left {
+    width: 40%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;  
+    gap: 40px 40px;
+}
+.spec-item h1 {
+    font-size: 2.8rem;
+    margin: 0;
+    font-weight: 700;
+}
+
+.spec-item h2 {
+    font-size: 2.8rem;
+    margin: 0;
+    font-weight: 700;
+}
+
+.spec-item p {
+    font-size: 0.9rem;
+    margin: 5px 0 0 0;
+    letter-spacing: 1px;
+    opacity: 0.7;
+    text-transform: uppercase;
+}
+
+
+.specs-right {
+    width: 50%;
+    font-size: 1.2rem;
+    line-height: 1.6;
+}
+.donji-container {
+    display: flex;
+    flex-direction: column;  
+    justify-content: center;
+    align-items: center;
+    padding: 80px 20px;
+    background-color: #d7e0e0;
+    color: #000;
+    font-family: Arial, sans-serif;
+}
+
+.naslov {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 20px;   
+}
+
+.naslov h2{
+    font-size: 4rem;       
+    font-weight: 700;
+}
+
+.tekst-donji {
+    width: 50%;             
+    font-size: 1.2rem;
+    line-height: 1.6;
+    text-align: center;
+    margin-top: -20px;       
+}
+.footer {
+    background-color: #0f0f0f;
+    color: #fff;
+    padding: 40px;
+    font-family: Arial, sans-serif;
+}
+
+.footer-top {
+    display: flex;
+    gap: 80px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.footer-column h3 {
+    margin-bottom: 15px;
+    font-size: 16px;
+    letter-spacing: 1px;
+}
+
+.footer-column ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-column ul li {
+    margin: 8px 0;
+}
+
+.footer-column ul li a {
+    text-decoration: none;
+    color: #aaa;
+}
+
+.footer-column ul li a:hover {
+    color: #fff;
+}
+
+.footer-line {
+    border: none;
+    border-top: 1px solid #444;
+    margin: 30px 0;
+}
+
+.footer-social {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.footer-social a {
+    color: #aaa;
+    text-decoration: none;
+}
+
+.footer-social a:hover {
+    color: #fff;
+}
+
+.hotspots {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+#hotspots {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+
+.hotspot {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: rgb(255, 255, 255);
+    position: absolute;
+    transform: translate(-50%, -50%);
+    animation: pulse 2s infinite ease-in-out;
+}
+
+@keyframes pulse {
+    0%   { transform: translate(-50%, -50%) scale(1); opacity: 1; }
+    100% { transform: translate(-50%, -50%) scale(1.7); opacity: 0; }
+}
+
+.hero-voznja {
+    position: relative;
+    width: 100%;
+    height: 100vh; 
+    overflow: hidden;
+}
+
+.hero-voznja img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero-voznja .section-title {
+    position: absolute;  
+    top: 40%;            
+    left: 50%;           
+    transform: translate(-50%, -50%); 
+    text-align: center;
+    font-size: 12vw;
+    font-weight: 900;
+    color: white;
+    text-shadow: 0 0 25px rgba(0,0,0,0.7);
+    z-index: 10;
+}
+.sidebar {
+  height: 100%;
+  width: 0;
+  position: fixed;
+  z-index: 1;
+  top: 0;
+  left: 0;
+  background-color: #111;
+  overflow-x: hidden;
+  transition: 0.5s;
+  padding-top: 60px;
+}
+
+.sidebar a {
+  padding: 8px 8px 8px 32px;
+  text-decoration: none;
+  font-size: 25px;
+  color: #818181;
+  display: block;
+  transition: 0.3s;
+}
+
+.sidebar a:hover {
+  color: #f1f1f1;
+}
+
+.openbtn {
+  font-size: 20px;
+  cursor: pointer;
+  background-color: #111;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+}
+
+.openbtn:hover {
+  background-color: #444;
+}
+
+@media screen and (max-height: 450px) {
+  .sidebar {padding-top: 15px;}
+  .sidebar a {font-size: 18px;}
+}
+.navigacija{
+    overflow: hidden;
+    background-image: url("../Slike/POCETNA/providno.png");  
+}
+.navigacija a{
+    float : right;
+    text-align: center;
+    padding: 14px 16px;
+    font-size: 12px;
+    justify-content: space-between;
+    font-family: Georgia, serif;
+}
+
+h1 {
+    margin-bottom: 10px;
+    color: #fff; 
+}
+
+#game {
+  display: flex;
+  gap: 40px;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+#game-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.pieces-row {
+  display: flex;
+  gap: 10px;
+}
+
+.pieces-column {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+#board {
+  display: grid;
+  grid-template-columns: repeat(4, 100px);
+  grid-template-rows: repeat(4, 100px);
+  gap: 5px;
+  background: #eee;
+  padding: 5px;
+}
+
+#pieces, #board {
+display: grid;
+grid-template-columns: repeat(4, 100px);
+grid-gap: 10px;
+margin: 20px 0;
+}
+
+
+.slot {
+width: 100px;
+height: 100px;
+
+background: #fff;
+}
+
+
+.piece {
+width: 100px;
+height: 100px;
+cursor: grab;
+}
+
+
+.piece:active {
+cursor: grabbing;
+}
+
+
+button {
+padding: 8px 14px;
+font-size: 14px;
+cursor: pointer;
+}
+#calculator {
+    display: flex;
+    gap: 40px;
+  }
+
+  #input-panel, #summary-panel {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  }
+
+  #input-panel {
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  #input-panel label {
+    font-weight: bold;
+  }
+
+  #input-panel select, #input-panel input {
+    padding: 6px;
+    font-size: 14px;
+    width: 100%;
+  }
+
+  #summary-panel {
+    width: 350px;
+  }
+
+  #summary-panel h3 {
+    margin-top: 0;
+  }
+
+  #summary-panel hr {
+    margin: 15px 0;
+  }
+
+  .monthly-payment {
+    font-size: 18px;
+    font-weight: bold;
+    color: #2c3e50;
+  }

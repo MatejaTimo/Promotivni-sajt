@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+
+<div id="KOLA" class="sidebar">
+  <a href="SF90-Promocija.html">SF90 Stradale</a>
+  <a href="LaFerrari-Promocija.html">LaFerrari</a>
+  <a href="Roma-Promocija.html">Roma</a>
+  <a href="849-Promocija.html">849 Testarossa</a>
+  <a href="488Pista-Promocija.html">488 Pista</a>
+</div>
+
+<div id="NASA" class="sidebar">
+    <a href="kredit.html">Računanje kredita</a>
+</div>
+
+<div id="IGRA" class="sidebar">
+  <a href="puzzle-sf90.html">PUZZLE</a>
+</div>
+
+<div class="navigacija">
+<a href="index.html" id="Logo"><img id="Logo" src="Slike/POCETNA/logo.png"></a>
+<button href="JavaScript:void(0)" id="btnKola" class="openbtn">SPORTSKA KOLA</button>
+<button href="JavaScript:void(0)" id="btnNasa" class="openbtn">USLUGE</button>
+<button href="JavaScript:void(0)" id="btnIgra" class="openbtn">PROBAJTE NAŠU IGRU</button>
+</div>
+<div class="Promocija">
+<section class="hero-video">
+<video id="trVideo" autoplay muted loop playsinline> 
+    <source src="Slike/SF90/Video/SF90.mp4" type="video/mp4">
+</video>
+<h1 class="hero-title">FERRARI SF90 STRADALE</h1>
+</section>
+<section class="tekst1">
+    <section class="specs-container">
+
+    <div class="specs-left">
+        <div class="spec-item">
+            <h2>V8</h2>
+            <p>MOTOR</p>
+        </div>
+
+        <div class="spec-item">
+            <h2>2.5 s</h2>
+            <p>0-100 KM/H</p>
+        </div>
+
+        <div class="spec-item">
+            <h2>120 kW</h2>
+            <p>ELEKTRIČNA SNAGA</p>
+        </div>
+
+        <div class="spec-item">
+            <h2>1000 ks</h2>
+            <p>MAKSIMALNA SNAGA</p>
+        </div>
+    </div>
+
+    <div class="specs-right">
+        <p>
+            SF90 Stradale je prvi Ferrari koji koristi PHEV (Plug-in Hybrid Electric Vehicle) arhitekturu, 
+            gde je motor sa unutrašnjim sagorevanjem integrisan sa tri električna motora, 
+            od kojih su dva nezavisna i smeštena na prednjoj osovini, 
+            dok se treći nalazi pozadi, između motora i menjača.
+        </p>
+    </div>
+
+</section>
+</section>
+
+<section class="hero-image hero-voznja">
+    <img src="Slike/SF90/Slike/voznja.jpg" alt="voznja">
+    <h1 class="section-title">HYBRID</h1>
+</section>
+
+<section class="tekst1 donji-container">
+    <div class="naslov">
+        <h2>TRKAČKO NASLEĐE</h2>
+    </div>
+
+    <div class="tekst-donji">
+        <p>
+            Ime automobila sažima pravi značaj svega što je postignuto u pogledu performansi. Pominjanje 90. godišnjice osnivanja Scuderia Ferrari naglašava snažnu vezu koja je oduvek postojala između Ferrarijevih trkačkih i serijskih automobila. Sjajno sažimanje najnaprednijih tehnologija razvijenih u Maranelu, SF90 Stradale je takođe savršen prikaz kako Ferrari odmah prenosi znanje i veštine stečene u takmičenjima na svoje serijske automobile.
+        </p>
+    </div>
+</section>
+</div>
+<section class="hero-image" style="position:relative;">
+    <img id = "auto" src="Slike/SF90/Slike/sf90.jpg" alt="auto" usemap="#ferrari"></img>
+<div id="hotspots"></div>
+</section>
+
+<footer class="footer">
+
+    <div class="footer-top">
+
+        <div class="footer-column">
+            <h3>SPORTSKA KOLA</h3>
+            <ul>
+                <li><a href="SF90-Promocija.html">SF90 Stradale</a></li>
+                <li><a href="LaFerrari-Promocija.html">LaFerrari</a></li>
+                <li><a href="Roma-Promocija.html">Roma</a></li>
+                <li><a href="849-Promocija.html">849 Testarossa</a></li>
+                <li><a href="488Pista-Promocija.html">488 Pista</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-column">
+            <h3>USLUGE</h3>
+            <ul>
+                <li><a href="kredit.html">Računanje kredita</a></li>
+            </ul>
+        </div>
+        <div class="footer-column">
+            <h3>PROBAJTE NAŠU IGRU</h3>
+            <ul>
+                <li><a href="puzzle-sf90.html">Puzzle</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <hr class="footer-line">
+
+    <div class="footer-social">
+        <a href="#">Facebook</a>
+        <a href="#">Instagram</a>
+        <a href="#">TikTok</a>
+        <a href="#">X</a>
+        <a href="#">YouTube</a>
+    </div>
+
+    <hr class="footer-line">
+
+</footer> 
+
+    <map name="ferrari">
+        <area shape="rect" coords="1300,400,1500,500" href="#" data-model = "sf90" data-part="skladiste" alt="skladiste" data-img="Slike/SF90/Slike/skladiste.jpg">
+        <area shape="rect" coords="400,300,600,500" href="#" data-model = "sf90" data-part="enterijer" alt="enterijer" data-img="Slike/SF90/Slike/enterijer.jpg">
+        <area shape="rect" coords="70,130,220,280" href="#" data-model = "sf90" data-part="motor" alt="motor" data-img="Slike/SF90/Slike/motor.jpg">
+    </map>
+
+    
+    
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js"></script>
+<script src="JavaScript/script.js"></script>
+</body>
+</html>
